@@ -1,28 +1,16 @@
 {
-  "generated_at": "2026-12-04T22:03:16.670406-03:00",
-  "source_run_dir": "run_20261204_220239",
+  "generated_at": "2026-12-05T07:52:31.492669-03:00",
+  "source_run_dir": "run_20261205_075154",
   "cards": {
-    "vigentes": 27,
+    "vigentes": 12,
     "ultimas24h": 65,
-    "autoridadesAtivas": 15,
-    "alertasExtremos": 1
+    "autoridadesAtivas": 14,
+    "alertasExtremos": 0
   },
   "latest_alerts": [
     {
-      "time": "21:14",
-      "date": "04/12/2026",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "senderNameShort": "DC Minas Gerais",
-      "event": "Vendaval",
-      "nivel": "Alto",
-      "location": "MINAS GERAIS/MG",
-      "uf": "MG",
-      "headline": "Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se!",
-      "status": "vigente"
-    },
-    {
-      "time": "21:01",
-      "date": "04/12/2026",
+      "time": "07:30",
+      "date": "05/12/2026",
       "senderName": "Defesa Civil Estadual do Amazonas",
       "senderNameShort": "DC Amazonas",
       "event": "Chuvas Intensas",
@@ -33,8 +21,20 @@
       "status": "vigente"
     },
     {
-      "time": "20:48",
-      "date": "04/12/2026",
+      "time": "05:37",
+      "date": "05/12/2026",
+      "senderName": "Defesa Civil Estadual de Goiás",
+      "senderNameShort": "DC Goiás",
+      "event": "Alagamentos",
+      "nivel": "Severo",
+      "location": "Rio Verde/GO",
+      "uf": "GO",
+      "headline": "Defesa Civil:Alerta em Rio Verde: risco alto de alagamentos e enxurradas na regiao do Barrinha. Evite riscos, nao transite em areas alagadas. Emergencia 193",
+      "status": "vigente"
+    },
+    {
+      "time": "03:19",
+      "date": "05/12/2026",
       "senderName": "Defesa Civil Estadual do Amazonas",
       "senderNameShort": "DC Amazonas",
       "event": "Chuvas Intensas",
@@ -42,30 +42,30 @@
       "location": "AMAZONAS/AM",
       "uf": "AM",
       "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
+      "status": "expirado"
+    },
+    {
+      "time": "02:35",
+      "date": "05/12/2026",
+      "senderName": "Defesa Civil Estadual de Minas Gerais",
+      "senderNameShort": "DC Minas Gerais",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "location": "Lagamar/MG, Vazante/MG",
+      "uf": "MG",
+      "headline": "Defesa Civil:Alerta de tempestade com chuvas intensas.  Risco de alagamentos e enxurradas.  Proteja-se",
       "status": "vigente"
     },
     {
-      "time": "20:44",
-      "date": "04/12/2026",
+      "time": "01:19",
+      "date": "05/12/2026",
       "senderName": "Defesa Civil Estadual de Minas Gerais",
       "senderNameShort": "DC Minas Gerais",
-      "event": "Vendaval",
+      "event": "Chuvas Intensas",
       "nivel": "Alto",
       "location": "MINAS GERAIS/MG",
       "uf": "MG",
-      "headline": "Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se!",
-      "status": "vigente"
-    },
-    {
-      "time": "19:50",
-      "date": "04/12/2026",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "senderNameShort": "DC São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "SÃO PAULO/SP",
-      "uf": "SP",
-      "headline": "Defesa Civil:19:50 - Chuva na regiao de Jaborandi e Guaira. Tem raios e vento. Atinge municipios vizinhos. Redobre a atencao nas proximas horas.",
+      "headline": "Defesa Civil:Alerta de tempestade com chuvas intensas.  Risco de alimentos e enxurradas.  Proteja-se",
       "status": "expirado"
     }
   ],
@@ -73,22 +73,22 @@
     {
       "name": "Defesa Civil Estadual de Minas Gerais",
       "short_name": "DC Minas Gerais",
-      "count": 32
+      "count": 30
     },
     {
       "name": "Defesa Civil Estadual do Amazonas",
       "short_name": "DC Amazonas",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Defesa Civil Estadual De São Paulo",
       "short_name": "DC São Paulo",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Defesa Civil Estadual de Goiás",
       "short_name": "DC Goiás",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Defesa Civil do Distrito Federal",
@@ -128,29 +128,25 @@
     },
     {
       "label": "Médio",
-      "count": 15
+      "count": 14
     },
     {
       "label": "Alto",
-      "count": 33
+      "count": 36
     },
     {
       "label": "Severo",
-      "count": 15
-    },
-    {
-      "label": "Extremo",
-      "count": 1
+      "count": 14
     }
   ],
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 47
+      "count": 52
     },
     {
       "label": "Vendaval",
-      "count": 6
+      "count": 4
     },
     {
       "label": "Incêndios Em Áreas Não Protegidas, Com Reflexos Na Qualidade Do Ar",
@@ -158,11 +154,11 @@
     },
     {
       "label": "Alagamentos",
-      "count": 3
+      "count": 2
     },
     {
       "label": "Inundações",
-      "count": 3
+      "count": 2
     },
     {
       "label": "Enxurradas",
@@ -170,25 +166,25 @@
     },
     {
       "label": "Outros",
-      "count": 2
+      "count": 1
     }
   ],
   "uf_distribution": [
     {
       "uf": "MG",
-      "count": 33
+      "count": 31
     },
     {
       "uf": "AM",
-      "count": 10
+      "count": 11
     },
     {
       "uf": "SP",
-      "count": 8
+      "count": 9
     },
     {
       "uf": "GO",
-      "count": 4
+      "count": 5
     },
     {
       "uf": "RJ",
@@ -213,23 +209,149 @@
     {
       "uf": "MS",
       "count": 1
-    },
-    {
-      "uf": "ES",
-      "count": 1
     }
   ],
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 27
+      "count": 12
     },
     {
       "label": "expirado",
-      "count": 38
+      "count": 53
     }
   ],
   "all_alerts": [
+    {
+      "date": "05/12/2026",
+      "time": "07:30",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
+      "status": "vigente",
+      "onset": "2026-12-05T07:30:31-03:00",
+      "expires": "2026-12-05T11:10:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "05:37",
+      "senderName": "Defesa Civil Estadual de Goiás",
+      "event": "Alagamentos",
+      "nivel": "Severo",
+      "uf": "GO",
+      "location": "Rio Verde/GO",
+      "headline": "Defesa Civil:Alerta em Rio Verde: risco alto de alagamentos e enxurradas na regiao do Barrinha. Evite riscos, nao transite em areas alagadas. Emergencia 193",
+      "status": "vigente",
+      "onset": "2026-12-05T05:37:44-03:00",
+      "expires": "2026-12-05T10:00:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "03:19",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
+      "status": "expirado",
+      "onset": "2026-12-05T03:19:52-03:00",
+      "expires": "2026-12-05T07:10:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "02:35",
+      "senderName": "Defesa Civil Estadual de Minas Gerais",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "MG",
+      "location": "Lagamar/MG, Vazante/MG",
+      "headline": "Defesa Civil:Alerta de tempestade com chuvas intensas.  Risco de alagamentos e enxurradas.  Proteja-se",
+      "status": "vigente",
+      "onset": "2026-12-05T02:35:16-03:00",
+      "expires": "2036-12-05T04:30:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "01:19",
+      "senderName": "Defesa Civil Estadual de Minas Gerais",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "MG",
+      "location": "MINAS GERAIS/MG",
+      "headline": "Defesa Civil:Alerta de tempestade com chuvas intensas.  Risco de alimentos e enxurradas.  Proteja-se",
+      "status": "expirado",
+      "onset": "2026-12-05T01:19:55-03:00",
+      "expires": "2026-12-05T03:15:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "00:33",
+      "senderName": "Defesa Civil Estadual de Minas Gerais",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "MG",
+      "location": "MINAS GERAIS/MG",
+      "headline": "Defesa Civil:Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite areas alagadas e encostas. Procure local seguro!",
+      "status": "expirado",
+      "onset": "2026-12-05T00:33:40-03:00",
+      "expires": "2026-12-05T02:15:00-03:00"
+    },
+    {
+      "date": "05/12/2026",
+      "time": "00:00",
+      "senderName": "Defesa Civil Estadual de Goiás",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "GO",
+      "location": "GOIÁS/GO",
+      "headline": "Defesa Civil:Chuvas Intensas: Possibilidade de chuvas fortes e ventos intensos nas proximas 24 horas, com risco de alagamento e raios. Emergencia 193",
+      "status": "vigente",
+      "onset": "2026-12-05T00:00:00-03:00",
+      "expires": "2026-12-05T23:59:00-03:00"
+    },
+    {
+      "date": "04/12/2026",
+      "time": "23:43",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
+      "status": "expirado",
+      "onset": "2026-12-04T23:43:28-03:00",
+      "expires": "2026-12-05T03:00:00-03:00"
+    },
+    {
+      "date": "04/12/2026",
+      "time": "23:01",
+      "senderName": "Defesa Civil Estadual de Minas Gerais",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "MG",
+      "location": "Cabeceira Grande/MG, Unaí/MG",
+      "headline": "Defesa Civil:Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite areas alagadas e encostas. Procure local seguro!",
+      "status": "expirado",
+      "onset": "2026-12-04T23:01:15-03:00",
+      "expires": "2026-12-05T00:55:00-03:00"
+    },
+    {
+      "date": "04/12/2026",
+      "time": "22:06",
+      "senderName": "Defesa Civil Estadual De São Paulo",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SP",
+      "location": "SÃO PAULO/SP",
+      "headline": "Defesa Civil:22:06 - Chuva na regiao de Guaraci e Olimpia. Tem raios e vento. Atinge municipios vizinhos. Redobre a atencao nas proximas horas.",
+      "status": "expirado",
+      "onset": "2026-12-04T22:06:48-03:00",
+      "expires": "2026-12-04T23:55:00-03:00"
+    },
     {
       "date": "04/12/2026",
       "time": "21:14",
@@ -239,7 +361,7 @@
       "uf": "MG",
       "location": "MINAS GERAIS/MG",
       "headline": "Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T21:14:42-03:00",
       "expires": "2026-12-04T23:10:00-03:00"
     },
@@ -252,7 +374,7 @@
       "uf": "AM",
       "location": "AMAZONAS/AM",
       "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T21:01:36-03:00",
       "expires": "2026-12-04T23:00:00-03:00"
     },
@@ -265,7 +387,7 @@
       "uf": "AM",
       "location": "AMAZONAS/AM",
       "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T20:48:51-03:00",
       "expires": "2026-12-04T23:00:00-03:00"
     },
@@ -278,7 +400,7 @@
       "uf": "MG",
       "location": "MINAS GERAIS/MG",
       "headline": "Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T20:44:59-03:00",
       "expires": "2026-12-04T22:40:00-03:00"
     },
@@ -382,7 +504,7 @@
       "uf": "DF",
       "location": "/DF",
       "headline": "Defesa Civil: ATENCAO! Chuvas fortes podem causar alagamentos, enxurradas e quedas de arvores. Emergencia ligue 199 ou 193",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T17:01:21-03:00",
       "expires": "2026-12-04T23:55:00-03:00"
     },
@@ -395,7 +517,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:55 - Chuva na regiao de Igarapava e Pedregulho. Tem raios e vento. Atinge municipios vizinhos. Redobre a atencao nas proximas horas.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T17:00:42-03:00",
       "expires": "2026-12-04T23:55:00-03:00"
     },
@@ -408,7 +530,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:55 - Chuva se espalhando pela regiao de Caconde, Mococa e Divinolandia. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T16:57:38-03:00",
       "expires": "2026-12-04T23:30:00-03:00"
     },
@@ -499,7 +621,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:Chuva na regiao de Ribeirao Preto, Pontal, Serrana e Cajuru. Tem vento. Atinge municipios vizinhos. Possibilidade de inundacao nas areas de risco.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T16:13:46-03:00",
       "expires": "2026-12-04T22:30:00-03:00"
     },
@@ -616,7 +738,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:Chuva forte na regiao de Altinopolis. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T14:27:10-03:00",
       "expires": "2026-12-04T23:30:00-03:00"
     },
@@ -668,7 +790,7 @@
       "uf": "RJ",
       "location": "Niterói/RJ",
       "headline": "Defesa Civil:Retorno para Estagio de VIGILANCIA em Niteroi as 14h00min desta 6feira (04/12).Previsao de chuva fraca isolada nas proximas horas.Emergencia 199.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T14:09:12-03:00",
       "expires": "2026-12-05T00:00:00-03:00"
     },
@@ -681,7 +803,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:Chuva forte na regiao de Batatais e Brodowski. Tem raios e vento. Atinge municipios vizinhos. Caso necessario, busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T14:06:23-03:00",
       "expires": "2026-12-04T22:30:00-03:00"
     },
@@ -694,7 +816,7 @@
       "uf": "PA",
       "location": "Belém/PA",
       "headline": "Defesa Civil:SEOPDEC: REGIAO METROPOLITANA DE BELEM, Alertas de chuvas e raios MODERADO para hoje 04DEZ. Risco de alagamentos e destelhamentos. Atencao!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T13:50:43-03:00",
       "expires": "2026-12-04T23:55:00-03:00"
     },
@@ -720,7 +842,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:Chuva forte na regiao de Franca e Patrocinio Paulista. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T13:12:26-03:00",
       "expires": "2026-12-04T22:30:00-03:00"
     },
@@ -733,7 +855,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:12:50 - Chuva isolada na regiao de Sao Jose da Bela Vista e Restinga. Tem vento e condicao para raios. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T12:53:00-03:00",
       "expires": "2026-12-04T23:30:00-03:00"
     },
@@ -889,7 +1011,7 @@
       "uf": "RJ",
       "location": "Mesquita/RJ",
       "headline": "Defesa Civil:Mesquita(04/12 9:50):retorno p/ VIGILANCIA.Previsao de chuva fraca isolada nas proximas horas.Fiquem atentos aos alertas. Emerg:199",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T09:50:06-03:00",
       "expires": "2026-12-04T23:55:00-03:00"
     },
@@ -902,7 +1024,7 @@
       "uf": "MT",
       "location": "/MT",
       "headline": "Defesa Civil:MT. Previsao de Chuva ate 30mm/h, ventos de 40 a 60km/h. Riscos de queda de galhos de arvores, alagamentos e descargas eletricas. Ligue: 193/199.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T09:45:13-03:00",
       "expires": "2026-12-05T00:55:00-03:00"
     },
@@ -915,7 +1037,7 @@
       "uf": "RO",
       "location": "/RO",
       "headline": "Defesa Civil:Chuvas e ventos em areas sob aviso. Evite locais alagados, mantenha distancia de arvores, postes e fios rompidos. Emergencia ligue 193,192 ou 190.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T09:39:17-03:00",
       "expires": "2026-12-05T00:59:00-03:00"
     },
@@ -928,7 +1050,7 @@
       "uf": "MS",
       "location": "Maracaju/MS",
       "headline": "Defesa Civil:Alerta de PROBABILIDADE de Chuvas Intensas para Maracaju/MS. Favor observar a evolucao do tempo visualmente e caso necessario PROTEJA-SE",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-04T08:31:40-03:00",
       "expires": "2026-12-05T00:55:00-03:00"
     },
@@ -944,154 +1066,23 @@
       "status": "expirado",
       "onset": "2026-12-04T07:56:32-03:00",
       "expires": "2026-12-04T11:50:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "06:26",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "uf": "MG",
-      "location": "MINAS GERAIS/MG",
-      "headline": "Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte.Proteja-se!",
-      "status": "expirado",
-      "onset": "2026-12-04T06:26:01-03:00",
-      "expires": "2026-12-04T09:20:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "04:30",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Solo/Lama",
-      "nivel": "Alto",
-      "uf": "AM",
-      "location": "Humaitá/AM",
-      "headline": "Defesa Civil:ALERTA RISCO ALTO: Deslizamento. Evite encostas e areas de risco. Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-04T04:30:54-03:00",
-      "expires": "2026-12-04T08:15:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "04:24",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "uf": "AM",
-      "location": "AMAZONAS/AM",
-      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa com risco de alagamentos e enxurradas. Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-04T04:24:21-03:00",
-      "expires": "2026-12-04T08:15:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "01:38",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Vendaval",
-      "nivel": "Alto",
-      "uf": "MG",
-      "location": "MINAS GERAIS/MG",
-      "headline": "Defesa Civil:Alerta de tempestade com possibilidade de vendaval e chuva forte. Procure abrigo seguro, evite arvores e areas sujeitas a alagamentos.",
-      "status": "expirado",
-      "onset": "2026-12-04T01:38:30-03:00",
-      "expires": "2026-12-04T03:35:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "01:01",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Inundações",
-      "nivel": "Extremo",
-      "uf": "MG",
-      "location": "Eugenópolis/MG",
-      "headline": "Defesa Civil:Rio Gaviao em rapida elevacao. Risco de inundacao. Moradores ribeirinhos, evacuem imediatamente os imoveis e busquem locais seguros.",
-      "status": "expirado",
-      "onset": "2026-12-04T01:01:00-03:00",
-      "expires": "2026-12-04T02:55:00-03:00"
-    },
-    {
-      "date": "04/12/2026",
-      "time": "00:00",
-      "senderName": "Defesa Civil Estadual de Goiás",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "GO",
-      "location": "/GO",
-      "headline": "Defesa Civil:Possibilidade de chuvas e ventos intensos nas proximas 24 horas, com baixo risco de alagamento e raios. Emergencia 193",
-      "status": "vigente",
-      "onset": "2026-12-04T00:00:00-03:00",
-      "expires": "2026-12-04T23:55:00-03:00"
-    },
-    {
-      "date": "03/12/2026",
-      "time": "23:30",
-      "senderName": "Defesa Civil Estadual do Espírito Santo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "ES",
-      "location": "ESPÍRITO SANTO/ES",
-      "headline": "Defesa Civil:(ES) ALERTA de CHUVA e RAIOS nas regioes de Jaguare, Nova Venecia, Ecoporanga, Vila Pavao, Sao Mateus nas proximas 03 horas. Emergencia ligue 193.",
-      "status": "expirado",
-      "onset": "2026-12-03T23:30:14-03:00",
-      "expires": "2026-12-04T03:00:00-03:00"
-    },
-    {
-      "date": "03/12/2026",
-      "time": "23:13",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Vendaval",
-      "nivel": "Alto",
-      "uf": "MG",
-      "location": "MINAS GERAIS/MG",
-      "headline": "Defesa Civil:Alerta de tempestade com possibilidade de vendaval e chuva forte. Procure abrigo seguro, evite arvores e areas sujeitas a alagamentos.",
-      "status": "expirado",
-      "onset": "2026-12-03T23:13:57-03:00",
-      "expires": "2026-12-04T01:10:00-03:00"
-    },
-    {
-      "date": "03/12/2026",
-      "time": "23:02",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Alagamentos",
-      "nivel": "Severo",
-      "uf": "MG",
-      "location": "Uberlândia/MG",
-      "headline": "Defesa Civil:Alerta de enxurradas e alagamentos. Atencao a Av. Rondon Pacheco. Evite o local e areas alagadas. Busque local seguro. Proteja-se.",
-      "status": "expirado",
-      "onset": "2026-12-03T23:02:03-03:00",
-      "expires": "2026-12-04T00:55:00-03:00"
-    },
-    {
-      "date": "03/12/2026",
-      "time": "22:10",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Alagamentos",
-      "nivel": "Severo",
-      "uf": "MG",
-      "location": "Betim/MG",
-      "headline": "Defesa Civil:Alerta de risco de alagamento  do Rio Betim e riacho das areias. Evite transitar na Avenida Edmeia ,Marco Tulio nas proximas horas. Proteja-se!",
-      "status": "expirado",
-      "onset": "2026-12-03T22:10:44-03:00",
-      "expires": "2026-12-04T00:05:00-03:00"
     }
   ],
   "summary": {
     "total_alerts": 65,
     "by_nivel": {
-      "Alto": 33,
-      "Médio": 15,
-      "Severo": 15,
-      "Baixo": 1,
-      "Extremo": 1
+      "Alto": 36,
+      "Médio": 14,
+      "Severo": 14,
+      "Baixo": 1
     },
     "by_channel_list": {
       "Google": 65
     },
     "by_region": {
-      "SE": 46,
-      "N": 12,
-      "CO": 7
+      "SE": 44,
+      "N": 13,
+      "CO": 8
     }
   }
 }
