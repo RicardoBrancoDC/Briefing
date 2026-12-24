@@ -1,15 +1,51 @@
 {
-  "generated_at": "2026-12-23T21:30:41.748192-03:00",
-  "source_run_dir": "run_20261223_212925",
+  "generated_at": "2026-12-24T06:00:57.972154-03:00",
+  "source_run_dir": "run_20261224_055802",
   "cards": {
-    "vigentes": 71,
-    "ultimas24h": 138,
+    "vigentes": 28,
+    "ultimas24h": 134,
     "autoridadesAtivas": 28,
     "alertasExtremos": 2
   },
   "latest_alerts": [
     {
-      "time": "20:52",
+      "time": "03:27",
+      "date": "24/12/2026",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "senderNameShort": "DC Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "location": "AMAZONAS/AM",
+      "uf": "AM",
+      "headline": "Defesa Civil:Alerta de Chuvas Intensas para AMAZONAS/AM. Se houver vendaval ou descargas eletricas, fique atento as recomendacoes para estes tipos de ameacas;",
+      "status": "vigente"
+    },
+    {
+      "time": "03:21",
+      "date": "24/12/2026",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "senderNameShort": "DC Amazonas",
+      "event": "Solo/Lama",
+      "nivel": "Alto",
+      "location": "Humaitá/AM",
+      "uf": "AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: Deslizamento. Evite encostas e areas de risco. Siga as orientacoes da defesa civil local.",
+      "status": "vigente"
+    },
+    {
+      "time": "21:48",
+      "date": "23/12/2026",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "senderNameShort": "DC Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "location": "AMAZONAS/AM",
+      "uf": "AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Evite transitar por areas de risco. Siga as orientacoes da defesa civil local.",
+      "status": "expirado"
+    },
+    {
+      "time": "21:30",
       "date": "23/12/2026",
       "senderName": "Defesa Civil Estadual De São Paulo",
       "senderNameShort": "DC São Paulo",
@@ -17,23 +53,11 @@
       "nivel": "Médio",
       "location": "SÃO PAULO/SP",
       "uf": "SP",
-      "headline": "Defesa Civil:20h51 Chuva isolada na regiao de Salesopolis, Santa Branca e Paraibuna. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente"
+      "headline": "Defesa Civil:21h30 Chuva isolada na regiao de Santa Gertrudes, Cordeiropolis e Araras. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
+      "status": "expirado"
     },
     {
-      "time": "20:50",
-      "date": "23/12/2026",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "senderNameShort": "DC São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Severo",
-      "location": "SÃO PAULO/SP",
-      "uf": "SP",
-      "headline": "Defesa Civil:20h50 Chuva forte e isolada na regiao de Santa Gertrudes e Cordeiropolis. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente"
-    },
-    {
-      "time": "20:44",
+      "time": "21:29",
       "date": "23/12/2026",
       "senderName": "Defesa Civil Estadual De São Paulo",
       "senderNameShort": "DC São Paulo",
@@ -41,49 +65,30 @@
       "nivel": "Médio",
       "location": "SÃO PAULO/SP",
       "uf": "SP",
-      "headline": "Defesa Civil:20h28 Chuva isolada na regiao de Itatiba, Tuiuti e Pinhalzinho. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente"
-    },
-    {
-      "time": "20:40",
-      "date": "23/12/2026",
-      "senderName": "Defesa Civil Estadual de Santa Catarina",
-      "senderNameShort": "DC Santa Catarina",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "location": "SANTA CATARINA/SC",
-      "uf": "SC",
-      "headline": "Defesa Civil:ATENCAO - 23/12 20:38 - TEMPORAL com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS, nas proximas 2 horas. Ocorrencias ligue 199 ou 193.",
-      "status": "vigente"
-    },
-    {
-      "time": "20:40",
-      "date": "23/12/2026",
-      "senderName": "Defesa Civil Estadual do Paraná",
-      "senderNameShort": "DC Paraná",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "location": "PARANÁ/PR",
-      "uf": "PR",
-      "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "vigente"
+      "headline": "Defesa Civil:21h23 Chuva isolada na regiao de Amparo, Serra Negra e Socorro. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
+      "status": "expirado"
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual De São Paulo",
       "short_name": "DC São Paulo",
-      "count": 35
-    },
-    {
-      "name": "Defesa Civil Estadual do Rio Grande do Sul",
-      "short_name": "DC Rio Grande do Sul",
-      "count": 20
+      "count": 37
     },
     {
       "name": "Defesa Civil Estadual de Minas Gerais",
       "short_name": "DC Minas Gerais",
-      "count": 19
+      "count": 18
+    },
+    {
+      "name": "Defesa Civil Estadual do Rio Grande do Sul",
+      "short_name": "DC Rio Grande do Sul",
+      "count": 17
+    },
+    {
+      "name": "Defesa Civil Estadual do Amazonas",
+      "short_name": "DC Amazonas",
+      "count": 12
     },
     {
       "name": "Defesa Civil Estadual do Paraná",
@@ -91,14 +96,9 @@
       "count": 12
     },
     {
-      "name": "Defesa Civil Estadual do Amazonas",
-      "short_name": "DC Amazonas",
-      "count": 11
-    },
-    {
       "name": "Defesa Civil Estadual de Santa Catarina",
       "short_name": "DC Santa Catarina",
-      "count": 9
+      "count": 7
     },
     {
       "name": "Defesa Civil de Niterói (RJ)",
@@ -124,15 +124,15 @@
   "level_distribution": [
     {
       "label": "Médio",
-      "count": 35
+      "count": 37
     },
     {
       "label": "Alto",
-      "count": 65
+      "count": 61
     },
     {
       "label": "Severo",
-      "count": 36
+      "count": 34
     },
     {
       "label": "Extremo",
@@ -142,44 +142,40 @@
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 74
+      "count": 75
     },
     {
       "label": "Onda De Calor",
-      "count": 25
+      "count": 22
     },
     {
       "label": "Granizo",
-      "count": 13
+      "count": 11
     },
     {
       "label": "Vendaval",
-      "count": 12
+      "count": 11
     },
     {
       "label": "Baixa Umidade Do Ar",
       "count": 4
     },
     {
-      "label": "Tempestade De Raios",
+      "label": "Solo/Lama",
       "count": 2
     },
     {
       "label": "Outros",
-      "count": 8
+      "count": 9
     }
   ],
   "uf_distribution": [
     {
       "uf": "SP",
-      "count": 35
+      "count": 37
     },
     {
       "uf": "MG",
-      "count": 21
-    },
-    {
-      "uf": "RS",
       "count": 20
     },
     {
@@ -187,16 +183,20 @@
       "count": 19
     },
     {
+      "uf": "RS",
+      "count": 17
+    },
+    {
+      "uf": "AM",
+      "count": 13
+    },
+    {
       "uf": "PR",
       "count": 12
     },
     {
-      "uf": "AM",
-      "count": 12
-    },
-    {
       "uf": "SC",
-      "count": 11
+      "count": 8
     },
     {
       "uf": "BA",
@@ -226,14 +226,79 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 71
+      "count": 28
     },
     {
       "label": "expirado",
-      "count": 67
+      "count": 106
     }
   ],
   "all_alerts": [
+    {
+      "date": "24/12/2026",
+      "time": "03:27",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:Alerta de Chuvas Intensas para AMAZONAS/AM. Se houver vendaval ou descargas eletricas, fique atento as recomendacoes para estes tipos de ameacas;",
+      "status": "vigente",
+      "onset": "2026-12-24T03:27:00-03:00",
+      "expires": "2026-12-24T08:25:00-03:00"
+    },
+    {
+      "date": "24/12/2026",
+      "time": "03:21",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Solo/Lama",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "Humaitá/AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: Deslizamento. Evite encostas e areas de risco. Siga as orientacoes da defesa civil local.",
+      "status": "vigente",
+      "onset": "2026-12-24T03:21:44-03:00",
+      "expires": "2026-12-24T13:15:00-03:00"
+    },
+    {
+      "date": "23/12/2026",
+      "time": "21:48",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Alto",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Evite transitar por areas de risco. Siga as orientacoes da defesa civil local.",
+      "status": "expirado",
+      "onset": "2026-12-23T21:48:51-03:00",
+      "expires": "2026-12-24T02:20:00-03:00"
+    },
+    {
+      "date": "23/12/2026",
+      "time": "21:30",
+      "senderName": "Defesa Civil Estadual De São Paulo",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SP",
+      "location": "SÃO PAULO/SP",
+      "headline": "Defesa Civil:21h30 Chuva isolada na regiao de Santa Gertrudes, Cordeiropolis e Araras. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
+      "status": "expirado",
+      "onset": "2026-12-23T21:30:45-03:00",
+      "expires": "2026-12-23T23:20:00-03:00"
+    },
+    {
+      "date": "23/12/2026",
+      "time": "21:29",
+      "senderName": "Defesa Civil Estadual De São Paulo",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SP",
+      "location": "SÃO PAULO/SP",
+      "headline": "Defesa Civil:21h23 Chuva isolada na regiao de Amparo, Serra Negra e Socorro. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
+      "status": "expirado",
+      "onset": "2026-12-23T21:29:45-03:00",
+      "expires": "2026-12-23T23:25:00-03:00"
+    },
     {
       "date": "23/12/2026",
       "time": "20:52",
@@ -243,7 +308,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h51 Chuva isolada na regiao de Salesopolis, Santa Branca e Paraibuna. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:52:37-03:00",
       "expires": "2026-12-23T22:45:00-03:00"
     },
@@ -256,7 +321,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h50 Chuva forte e isolada na regiao de Santa Gertrudes e Cordeiropolis. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:50:24-03:00",
       "expires": "2026-12-23T22:55:00-03:00"
     },
@@ -269,7 +334,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h28 Chuva isolada na regiao de Itatiba, Tuiuti e Pinhalzinho. Tem raios. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:44:01-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -282,7 +347,7 @@
       "uf": "SC",
       "location": "SANTA CATARINA/SC",
       "headline": "Defesa Civil:ATENCAO - 23/12 20:38 - TEMPORAL com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS, nas proximas 2 horas. Ocorrencias ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:40:58-03:00",
       "expires": "2026-12-23T22:40:00-03:00"
     },
@@ -295,7 +360,7 @@
       "uf": "PR",
       "location": "PARANÁ/PR",
       "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:40:54-03:00",
       "expires": "2026-12-23T23:40:00-03:00"
     },
@@ -308,7 +373,7 @@
       "uf": "PR",
       "location": "Lapa/PR",
       "headline": "Defesa Civil:PR VERMELHO: TEMPORAIS c INTENSAS RAJADAS DE VENTO, CHUVA INTENSA e GRANIZO na prox. 1h na sua regiao. Busque abrigo. Ocorrencias, 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:33:56-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -321,7 +386,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20:30 - Chuva forte na regiao de Guarulhos e Zona Leste de Sao Paulo. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo em local seguro",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:30:16-03:00",
       "expires": "2026-12-23T22:25:00-03:00"
     },
@@ -334,7 +399,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h09 Chuva forte na regiao de Pradopolis e Guariba. Tem raios, vento e chance de granizo. Atinge municipios vizinhos. Abrigue-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:10:37-03:00",
       "expires": "2026-12-23T22:10:00-03:00"
     },
@@ -347,7 +412,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h03 Chuva isolada na Zona Leste da Capital e em Guarulhos. Tem raios. Atinge municipios vizinhos. Abrigue-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T20:04:11-03:00",
       "expires": "2026-12-23T22:05:00-03:00"
     },
@@ -360,7 +425,7 @@
       "uf": "MG",
       "location": "MINAS GERAIS/MG",
       "headline": "Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T19:58:28-03:00",
       "expires": "2026-12-23T21:55:00-03:00"
     },
@@ -373,7 +438,7 @@
       "uf": "PR",
       "location": "PARANÁ/PR",
       "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T19:56:37-03:00",
       "expires": "2026-12-23T22:55:00-03:00"
     },
@@ -386,7 +451,7 @@
       "uf": "PR",
       "location": "PARANÁ/PR",
       "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T19:38:58-03:00",
       "expires": "2026-12-23T21:35:00-03:00"
     },
@@ -438,7 +503,7 @@
       "uf": "AM",
       "location": "AMAZONAS/AM",
       "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Evite transitar por areas de risco. Siga as orientacoes da defesa civil local.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T18:53:14-03:00",
       "expires": "2026-12-23T22:00:00-03:00"
     },
@@ -451,7 +516,7 @@
       "uf": "PR",
       "location": "PARANÁ/PR",
       "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T18:52:30-03:00",
       "expires": "2026-12-23T21:50:00-03:00"
     },
@@ -464,7 +529,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:18:26 - Chuva forte na regiao de Pirassununga. Tem raios, vento e granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T18:28:10-03:00",
       "expires": "2026-12-23T23:50:00-03:00"
     },
@@ -490,7 +555,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:18:07 - Chuva forte na regiao de Igarata. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T18:10:13-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -529,7 +594,7 @@
       "uf": "MG",
       "location": "MINAS GERAIS/MG",
       "headline": "Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T17:50:35-03:00",
       "expires": "2026-12-23T21:45:00-03:00"
     },
@@ -568,7 +633,7 @@
       "uf": "MG",
       "location": "MINAS GERAIS/MG",
       "headline": "Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T17:31:05-03:00",
       "expires": "2026-12-23T22:00:00-03:00"
     },
@@ -607,7 +672,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:17:06 - Chuva na regiao de Guarulhos. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T17:07:54-03:00",
       "expires": "2026-12-23T23:50:00-03:00"
     },
@@ -620,7 +685,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:17:03 - Chuva se espalhando entre Sao Jose dos Campos e Jacarei. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Abrigue-se.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T17:04:30-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -633,7 +698,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:59 - Chuva forte na regiao de Santa Isabel. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T17:01:04-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -659,7 +724,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:44 - Chuva forte persistente na regiao de Itaquaquecetuba. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T16:45:07-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -711,7 +776,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:18 - Chuva forte na regiao de Sao Bernardo do Campo e Diadema. Tem raios, vento e granizo. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T16:19:57-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -737,7 +802,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:15 - Chuva persistente na regiao de Santo Andre e Sao Caetano do Sul. Tem raios, vento e granizo. Atinge municipios vizinhos. Abrigue-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T16:17:08-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -750,7 +815,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:09 - Chuva forte se espalhando pela Zona Leste de Sao Paulo. Tem raios, vento e granizo. Atinge municipios vizinhos. Busque abrigo!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T16:11:19-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -763,7 +828,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:16:05 - Chuva na regiao de Mogi das Cruzes e Biritiba Mirim. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T16:07:25-03:00",
       "expires": "2026-12-23T23:50:00-03:00"
     },
@@ -802,7 +867,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:54 - Chuva forte na regiao de Santo Antonio de Posse. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:55:29-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -841,7 +906,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:48 - Chuva no extremo sul da Zona Sul de Sao Paulo. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:50:52-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -880,7 +945,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:40 - Chuva forte na regiao de Ribeirao Preto. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Tenha cuidado.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:44:48-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -893,7 +958,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:40 - Chuva forte se espalhando pela regiao de Caconde e Divinolandia. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:42:30-03:00",
       "expires": "2026-12-23T22:50:00-03:00"
     },
@@ -919,7 +984,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:35 - Chuva forte se espalhando na regiao de Franca. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:37:33-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -945,7 +1010,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:15:30 - Chuva na regiao de Sao Carlos. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T15:34:16-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -1049,7 +1114,7 @@
       "uf": "RJ",
       "location": "Magé/RJ",
       "headline": "Defesa Civil:MAGE. Previsao de chuva moderada com raios. Emergencia: Bombeiros: 193. Defesa Civil: 21 39557073. ZAP: 21 986445425 ou 993325170.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T14:56:42-03:00",
       "expires": "2026-12-23T23:55:00-03:00"
     },
@@ -1062,7 +1127,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:14:50 - Chuva persistente em Santa Barbara dOeste. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T14:50:51-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -1088,7 +1153,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:14:35 - Chuva se espalhando pela Serra da Mantiqueira. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T14:38:48-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -1101,7 +1166,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:14:33 - Chuva forte na regiao de Pilar do Sul. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T14:35:39-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -1179,7 +1244,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:14:15 - Chuva isolada em Araraquara. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T14:18:42-03:00",
       "expires": "2026-12-23T22:30:00-03:00"
     },
@@ -1335,7 +1400,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:13:05 - Chuva se espalhando pela regiao de Piracicaba e Limeira. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T13:06:13-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -1400,7 +1465,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:Chuva forte na regiao de Guarei. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T12:29:55-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -1478,7 +1543,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:12:10 - Chuva se espalhando pela regiao de Rio Claro. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T12:12:52-03:00",
       "expires": "2026-12-23T23:30:00-03:00"
     },
@@ -1699,7 +1764,7 @@
       "uf": "MT",
       "location": "MATO GROSSO/MT",
       "headline": "Defesa Civil:MT. Previsao de Chuva ate 30mm/h, ventos de 40 a 60km/h. Riscos de queda de galhos de arvores, alagamentos e descargas eletricas. Ligue: 193/199.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T10:08:03-03:00",
       "expires": "2026-12-24T00:55:00-03:00"
     },
@@ -1829,7 +1894,7 @@
       "uf": "SC",
       "location": "Blumenau/SC",
       "headline": "Defesa Civil:ALERTABLU-ATENCAO: Pancadas isoladas de chuva c/ trovoadas entre tarde e noite de hoje (23) em Blumenau. Fique atento! Emerg 199/193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-23T08:18:31-03:00",
       "expires": "2026-12-23T23:55:00-03:00"
     },
@@ -1910,140 +1975,23 @@
       "status": "expirado",
       "onset": "2026-12-23T06:10:00-03:00",
       "expires": "2026-12-23T07:10:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "06:00",
-      "senderName": "Defesa Civil Estadual de Santa Catarina",
-      "event": "Onda De Calor",
-      "nivel": "Alto",
-      "uf": "SC",
-      "location": "SANTA CATARINA/SC",
-      "headline": "Defesa Civil:Atencao Meteorologica SDC/SC 22/12 11:20 - Onda de calor entre a quarta-feira (23) e o sabado (26). Ocorrencias ligue 199 ou 193.",
-      "status": "vigente",
-      "onset": "2026-12-23T06:00:00-03:00",
-      "expires": "2026-12-26T20:00:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "06:00",
-      "senderName": "Defesa Civil Estadual de Santa Catarina",
-      "event": "Onda De Calor",
-      "nivel": "Alto",
-      "uf": "SC",
-      "location": "SANTA CATARINA/SC",
-      "headline": "Defesa Civil:Atencao Meteorologica SDC/SC 22/12 11:20 - Onda de calor entre a quarta-feira (23) e o sabado (26). Ocorrencias ligue 199 ou 193.",
-      "status": "vigente",
-      "onset": "2026-12-23T06:00:00-03:00",
-      "expires": "2026-12-26T20:00:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "05:52",
-      "senderName": "Defesa Civil Estadual do Rio Grande do Sul",
-      "event": "Granizo",
-      "nivel": "Alto",
-      "uf": "RS",
-      "location": "Lavras do Sul/RS, São Gabriel/RS",
-      "headline": "Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ granizo e vento. Risco ALTO de destelhamento. Val. ate 06h50. Mantenha-se seguro",
-      "status": "expirado",
-      "onset": "2026-12-23T05:52:03-03:00",
-      "expires": "2026-12-23T06:50:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "05:32",
-      "senderName": "Defesa Civil Estadual do Rio Grande do Sul",
-      "event": "Granizo",
-      "nivel": "Alto",
-      "uf": "RS",
-      "location": "Dom Pedrito/RS, Lavras do Sul/RS",
-      "headline": "Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ granizo e vento. Risco ALTO de destelhamento. Val. ate 06h30. Mantenha-se seguro",
-      "status": "expirado",
-      "onset": "2026-12-23T05:32:14-03:00",
-      "expires": "2026-12-23T06:30:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "05:10",
-      "senderName": "Defesa Civil Estadual do Rio Grande do Sul",
-      "event": "Vendaval",
-      "nivel": "Alto",
-      "uf": "RS",
-      "location": "Barra do Quaraí/RS, Uruguaiana/RS",
-      "headline": "Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 06h10. Mantenha-se seguro",
-      "status": "expirado",
-      "onset": "2026-12-23T05:10:00-03:00",
-      "expires": "2026-12-23T06:10:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "02:31",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "uf": "AM",
-      "location": "São Gabriel da Cachoeira/AM",
-      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Redobre o cuidado ao dirigir. Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-23T02:31:22-03:00",
-      "expires": "2026-12-23T04:25:00-03:00"
-    },
-    {
-      "date": "23/12/2026",
-      "time": "00:00",
-      "senderName": "Defesa Civil de Blumenau (SC)",
-      "event": "Onda De Calor",
-      "nivel": "Severo",
-      "uf": "SC",
-      "location": "Blumenau/SC",
-      "headline": "Defesa Civil:ALERTABLU-ATENCAO: ONDA DE CALOR em Blumenau, maximas de 40 a 42C entre os dias 23 a 26/12. Proteja-se! Emerg 199/193.",
-      "status": "vigente",
-      "onset": "2026-12-23T00:00:00-03:00",
-      "expires": "2026-12-26T18:00:00-03:00"
-    },
-    {
-      "date": "22/12/2026",
-      "time": "23:46",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "uf": "AM",
-      "location": "AMAZONAS/AM",
-      "headline": "Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Redobre o cuidado ao dirigir. Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-22T23:46:17-03:00",
-      "expires": "2026-12-23T03:00:00-03:00"
-    },
-    {
-      "date": "22/12/2026",
-      "time": "22:41",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "event": "Chuvas Intensas",
-      "nivel": "Severo",
-      "uf": "MG",
-      "location": "Itanhandu/MG",
-      "headline": "Defesa Civil:Alerta de chuvas intensas nas proximas horas com ventos fortes e risco de queda de arvores e  de energia eletrica.  Proteja-se em local seguro!",
-      "status": "expirado",
-      "onset": "2026-12-22T22:41:30-03:00",
-      "expires": "2026-12-23T00:38:00-03:00"
     }
   ],
   "summary": {
-    "total_alerts": 138,
+    "total_alerts": 134,
     "by_nivel": {
-      "Alto": 65,
-      "Severo": 36,
-      "Médio": 35,
+      "Alto": 61,
+      "Médio": 37,
+      "Severo": 34,
       "Extremo": 2
     },
     "by_channel_list": {
-      "Google": 138
+      "Google": 134
     },
     "by_region": {
-      "SE": 76,
-      "S": 43,
-      "N": 12,
+      "SE": 77,
+      "S": 37,
+      "N": 13,
       "NE": 4,
       "CO": 3
     }
