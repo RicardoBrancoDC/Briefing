@@ -1,28 +1,64 @@
 {
-  "generated_at": "2026-12-29T00:03:22.686968-03:00",
-  "source_run_dir": "run_20261229_000245",
+  "generated_at": "2026-12-29T09:43:50.118364-03:00",
+  "source_run_dir": "run_20261229_094304",
   "cards": {
-    "vigentes": 22,
-    "ultimas24h": 85,
-    "autoridadesAtivas": 19,
+    "vigentes": 21,
+    "ultimas24h": 88,
+    "autoridadesAtivas": 22,
     "alertasExtremos": 1
   },
   "latest_alerts": [
     {
-      "time": "23:58",
-      "date": "28/12/2026",
+      "time": "09:22",
+      "date": "29/12/2026",
       "senderName": "Defesa Civil Estadual de Santa Catarina",
       "senderNameShort": "DC Santa Catarina",
       "event": "Chuvas Intensas",
       "nivel": "Médio",
       "location": "SANTA CATARINA/SC",
       "uf": "SC",
-      "headline": "OBSERVAÇÃO - 28/12 23:55 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS pontuais para as regiões do Extremo Oeste, Oeste e Meio-Oeste nas próximas 3 horas. Ocorrências ligue 199 ou 193.",
+      "headline": "OBSERVAÇÃO - 29/12 09:20 - CHUVA de intensidade moderada a forte com ALAGAMENTOS pontuais para as regiões do Litoral Norte, Litoral Sul, Grande Florianópolis, Baixo, Médio e Alto Vale do Itajaí nas próximas 3 horas. Ocorrências ligue 199 ou 193.",
       "status": "vigente"
     },
     {
-      "time": "23:19",
-      "date": "28/12/2026",
+      "time": "09:19",
+      "date": "29/12/2026",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "senderNameShort": "DC Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "location": "Manicoré/AM, Rio Preto da Eva/AM",
+      "uf": "AM",
+      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Evite areas com historico de alagamento. Siga as orientacoes da defesa civil local.",
+      "status": "vigente"
+    },
+    {
+      "time": "09:14",
+      "date": "29/12/2026",
+      "senderName": "Defesa Civil de Mesquita (RJ)",
+      "senderNameShort": "DC Mesquita (RJ)",
+      "event": "Onda De Calor",
+      "nivel": "Alto",
+      "location": "Mesquita/RJ",
+      "uf": "RJ",
+      "headline": "Defesa Civil:Mesquita(29/12 9:15):previsao de temperaturas elevadas entre a manha e a tarde de hoje.Consuma bastante agua e eviste exposicao ao sol.Emerg:199",
+      "status": "vigente"
+    },
+    {
+      "time": "09:02",
+      "date": "29/12/2026",
+      "senderName": "Defesa Civil de Niterói (RJ)",
+      "senderNameShort": "DC Niterói (RJ)",
+      "event": "Onda De Calor",
+      "nivel": "Médio",
+      "location": "Niterói/RJ",
+      "uf": "RJ",
+      "headline": "Defesa Civil:Niteroi:Permanencia do Nivel 3 de calor nesta terca-feira (29/12).Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199",
+      "status": "vigente"
+    },
+    {
+      "time": "08:41",
+      "date": "29/12/2026",
       "senderName": "Defesa Civil Estadual do Amazonas",
       "senderNameShort": "DC Amazonas",
       "event": "Chuvas Intensas",
@@ -31,49 +67,18 @@
       "uf": "AM",
       "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.",
       "status": "vigente"
-    },
-    {
-      "time": "22:46",
-      "date": "28/12/2026",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "senderNameShort": "DC Minas Gerais",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "location": "Paracatu/MG",
-      "uf": "MG",
-      "headline": "Defesa Civil:Alerta de tempestade severa com vendaval e chuva forte com duracao de 02:00h. Proteja-se!",
-      "status": "vigente"
-    },
-    {
-      "time": "21:58",
-      "date": "28/12/2026",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "senderNameShort": "DC São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "location": "SÃO PAULO/SP",
-      "uf": "SP",
-      "headline": "Defesa Civil:21h58 Chuva isolada com raios e ventos em Buritizal, se deslocando em direcao a Pedregulho. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente"
-    },
-    {
-      "time": "21:23",
-      "date": "28/12/2026",
-      "senderName": "Defesa Civil Estadual de Minas Gerais",
-      "senderNameShort": "DC Minas Gerais",
-      "event": "Granizo",
-      "nivel": "Alto",
-      "location": "Riachinho/MG",
-      "uf": "MG",
-      "headline": "Defesa Civil:Alerta de tempestade severa com granizo, vendaval e chuva forte  com duracao de 02:00h. Proteja-se!",
-      "status": "expirado"
     }
   ],
   "top_emitters": [
     {
       "name": "Defesa Civil Estadual De São Paulo",
       "short_name": "DC São Paulo",
-      "count": 34
+      "count": 30
+    },
+    {
+      "name": "Defesa Civil Estadual do Amazonas",
+      "short_name": "DC Amazonas",
+      "count": 11
     },
     {
       "name": "Defesa Civil Estadual de Minas Gerais",
@@ -81,24 +86,24 @@
       "count": 10
     },
     {
-      "name": "Defesa Civil Estadual do Amazonas",
-      "short_name": "DC Amazonas",
-      "count": 9
-    },
-    {
       "name": "Defesa Civil Estadual do Rio Grande do Sul",
       "short_name": "DC Rio Grande do Sul",
       "count": 8
     },
     {
-      "name": "Defesa Civil Estadual do Paraná",
-      "short_name": "DC Paraná",
+      "name": "Defesa Civil Estadual de Santa Catarina",
+      "short_name": "DC Santa Catarina",
       "count": 6
     },
     {
-      "name": "Defesa Civil Estadual de Santa Catarina",
-      "short_name": "DC Santa Catarina",
-      "count": 4
+      "name": "Defesa Civil Estadual do Paraná",
+      "short_name": "DC Paraná",
+      "count": 5
+    },
+    {
+      "name": "Defesa Civil de Mesquita (RJ)",
+      "short_name": "DC Mesquita (RJ)",
+      "count": 2
     },
     {
       "name": "Defesa Civil de Niterói (RJ)",
@@ -106,18 +111,13 @@
       "count": 2
     },
     {
-      "name": "Defesa Civil de Petrópolis (RJ)",
-      "short_name": "DC Petrópolis (RJ)",
+      "name": "Defesa Civil de Belo Horizonte (MG)",
+      "short_name": "DC Belo Horizonte (MG)",
       "count": 1
     },
     {
-      "name": "Defesa Civil Estadual do Pará",
-      "short_name": "DC Pará",
-      "count": 1
-    },
-    {
-      "name": "Defesa Civil de Mesquita (RJ)",
-      "short_name": "DC Mesquita (RJ)",
+      "name": "Defesa Civil de Blumenau (SC)",
+      "short_name": "DC Blumenau (SC)",
       "count": 1
     }
   ],
@@ -128,11 +128,11 @@
     },
     {
       "label": "Médio",
-      "count": 39
+      "count": 41
     },
     {
       "label": "Alto",
-      "count": 30
+      "count": 31
     },
     {
       "label": "Severo",
@@ -146,61 +146,65 @@
   "event_distribution": [
     {
       "label": "Chuvas Intensas",
-      "count": 65
+      "count": 64
     },
     {
       "label": "Onda De Calor",
-      "count": 8
+      "count": 11
     },
     {
       "label": "Granizo",
       "count": 5
     },
     {
-      "label": "Inundações",
-      "count": 3
-    },
-    {
       "label": "Deslizamentos",
       "count": 2
     },
     {
-      "label": "Incêndios Em Áreas Não Protegidas, Com Reflexos Na Qualidade Do Ar",
+      "label": "Inundações",
+      "count": 2
+    },
+    {
+      "label": "Solo/Lama",
       "count": 1
     },
     {
       "label": "Outros",
-      "count": 1
+      "count": 3
     }
   ],
   "uf_distribution": [
     {
       "uf": "SP",
-      "count": 34
+      "count": 30
     },
     {
       "uf": "MG",
-      "count": 11
+      "count": 12
     },
     {
       "uf": "AM",
-      "count": 9
+      "count": 11
     },
     {
       "uf": "RJ",
-      "count": 9
+      "count": 10
     },
     {
       "uf": "RS",
       "count": 8
     },
     {
-      "uf": "PR",
-      "count": 6
+      "uf": "SC",
+      "count": 7
     },
     {
-      "uf": "SC",
-      "count": 4
+      "uf": "PR",
+      "count": 5
+    },
+    {
+      "uf": "GO",
+      "count": 1
     },
     {
       "uf": "PA",
@@ -222,14 +226,170 @@
   "status_distribution": [
     {
       "label": "vigente",
-      "count": 22
+      "count": 21
     },
     {
       "label": "expirado",
-      "count": 63
+      "count": 67
     }
   ],
   "all_alerts": [
+    {
+      "date": "29/12/2026",
+      "time": "09:22",
+      "senderName": "Defesa Civil Estadual de Santa Catarina",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SC",
+      "location": "SANTA CATARINA/SC",
+      "headline": "OBSERVAÇÃO - 29/12 09:20 - CHUVA de intensidade moderada a forte com ALAGAMENTOS pontuais para as regiões do Litoral Norte, Litoral Sul, Grande Florianópolis, Baixo, Médio e Alto Vale do Itajaí nas próximas 3 horas. Ocorrências ligue 199 ou 193.",
+      "status": "vigente",
+      "onset": "2026-12-29T09:22:58-03:00",
+      "expires": "2026-12-29T12:25:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "09:19",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "AM",
+      "location": "Manicoré/AM, Rio Preto da Eva/AM",
+      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Evite areas com historico de alagamento. Siga as orientacoes da defesa civil local.",
+      "status": "vigente",
+      "onset": "2026-12-29T09:19:34-03:00",
+      "expires": "2026-12-29T13:30:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "09:14",
+      "senderName": "Defesa Civil de Mesquita (RJ)",
+      "event": "Onda De Calor",
+      "nivel": "Alto",
+      "uf": "RJ",
+      "location": "Mesquita/RJ",
+      "headline": "Defesa Civil:Mesquita(29/12 9:15):previsao de temperaturas elevadas entre a manha e a tarde de hoje.Consuma bastante agua e eviste exposicao ao sol.Emerg:199",
+      "status": "vigente",
+      "onset": "2026-12-29T09:14:02-03:00",
+      "expires": "2026-12-29T20:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "09:02",
+      "senderName": "Defesa Civil de Niterói (RJ)",
+      "event": "Onda De Calor",
+      "nivel": "Médio",
+      "uf": "RJ",
+      "location": "Niterói/RJ",
+      "headline": "Defesa Civil:Niteroi:Permanencia do Nivel 3 de calor nesta terca-feira (29/12).Hidrate-se, use roupas leves e aplique protetor solar. Emergencia, 199",
+      "status": "vigente",
+      "onset": "2026-12-29T09:02:39-03:00",
+      "expires": "2026-12-29T16:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "08:41",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.",
+      "status": "vigente",
+      "onset": "2026-12-29T08:41:24-03:00",
+      "expires": "2026-12-29T13:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "08:33",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Solo/Lama",
+      "nivel": "Médio",
+      "uf": "AM",
+      "location": "Benjamin Constant/AM, Atalaia do Norte/AM",
+      "headline": "Defesa Civil:ALERTA RISCO MODERADO: Deslizamento. Evite encostas e acompanhe atualizacoes. Siga as orientacoes da defesa civil local.",
+      "status": "vigente",
+      "onset": "2026-12-29T08:33:34-03:00",
+      "expires": "2026-12-29T20:30:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "08:26",
+      "senderName": "Defesa Civil de Belo Horizonte (MG)",
+      "event": "Onda De Calor",
+      "nivel": "Alto",
+      "uf": "MG",
+      "location": "Belo Horizonte/MG",
+      "headline": "Defesa Civil:Onda de calor extrema devido a atuacao de uma massa de ar quente, no periodo da tarde, ate sabado (2). Proteja-se!",
+      "status": "vigente",
+      "onset": "2026-12-29T08:26:33-03:00",
+      "expires": "2027-01-02T18:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "08:18",
+      "senderName": "Defesa Civil de Blumenau (SC)",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SC",
+      "location": "Blumenau/SC",
+      "headline": "Defesa Civil:ALERTABLU-ATENCAO: Pancadas de chuva c/ trovoadas e risco de temporais isolados entre tarde e noite (29) em Blumenau. Fique atento! Emerg 199/193.",
+      "status": "vigente",
+      "onset": "2026-12-29T08:18:23-03:00",
+      "expires": "2026-12-29T23:55:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "08:02",
+      "senderName": "Defesa Civil Estadual de Goiás",
+      "event": "Onda De Calor",
+      "nivel": "Severo",
+      "uf": "GO",
+      "location": "/GO",
+      "headline": "Defesa Civil:Evite sol entre 10h e 16h. Hidrate-se, use roupas leves e protecao solar. Ambiente refrigerado.Evite exercicio pesado ao ar livre. Emergencia:193.",
+      "status": "vigente",
+      "onset": "2026-12-29T08:02:03-03:00",
+      "expires": "2026-12-30T00:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "06:35",
+      "senderName": "Defesa Civil Estadual do Rio Grande do Sul",
+      "event": "Vendaval",
+      "nivel": "Alto",
+      "uf": "RS",
+      "location": "RIO GRANDE DO SUL/RS",
+      "headline": "Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 07h35. Mantenha-se seguro",
+      "status": "expirado",
+      "onset": "2026-12-29T06:35:21-03:00",
+      "expires": "2026-12-29T07:35:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "03:26",
+      "senderName": "Defesa Civil Estadual do Amazonas",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "AM",
+      "location": "AMAZONAS/AM",
+      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.",
+      "status": "expirado",
+      "onset": "2026-12-29T03:26:08-03:00",
+      "expires": "2026-12-29T08:00:00-03:00"
+    },
+    {
+      "date": "29/12/2026",
+      "time": "01:50",
+      "senderName": "Defesa Civil Estadual de Santa Catarina",
+      "event": "Chuvas Intensas",
+      "nivel": "Médio",
+      "uf": "SC",
+      "location": "SANTA CATARINA/SC",
+      "headline": "OBSERVAÇÃO - 29/12 01:47 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS pontuais para as regiões do Meio-Oeste, Planalto Sul e Litoral Sul nas próximas 4 horas. Ocorrências ligue 199 ou 193.",
+      "status": "expirado",
+      "onset": "2026-12-29T01:50:05-03:00",
+      "expires": "2026-12-29T05:50:00-03:00"
+    },
     {
       "date": "28/12/2026",
       "time": "23:58",
@@ -239,7 +399,7 @@
       "uf": "SC",
       "location": "SANTA CATARINA/SC",
       "headline": "OBSERVAÇÃO - 28/12 23:55 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS pontuais para as regiões do Extremo Oeste, Oeste e Meio-Oeste nas próximas 3 horas. Ocorrências ligue 199 ou 193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T23:58:03-03:00",
       "expires": "2026-12-29T03:00:00-03:00"
     },
@@ -252,7 +412,7 @@
       "uf": "AM",
       "location": "AMAZONAS/AM",
       "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T23:19:38-03:00",
       "expires": "2026-12-29T03:00:00-03:00"
     },
@@ -265,7 +425,7 @@
       "uf": "MG",
       "location": "Paracatu/MG",
       "headline": "Defesa Civil:Alerta de tempestade severa com vendaval e chuva forte com duracao de 02:00h. Proteja-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T22:46:31-03:00",
       "expires": "2026-12-29T00:45:00-03:00"
     },
@@ -278,7 +438,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:21h58 Chuva isolada com raios e ventos em Buritizal, se deslocando em direcao a Pedregulho. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T21:58:00-03:00",
       "expires": "2026-12-29T01:30:00-03:00"
     },
@@ -382,7 +542,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h23 Chuva isolada na regiao de Igarapava. Tem raios e vento. Atinge municipios vizinhos. Tome cuidado nas proximas horas!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T20:23:39-03:00",
       "expires": "2026-12-29T01:30:00-03:00"
     },
@@ -408,7 +568,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h15 Chuva forte persistente em Ribeirao Corrente. Tem raios, vento e condicoes para granizo. Atinge municipios vizinhos. Abrigue-se!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T20:15:00-03:00",
       "expires": "2026-12-29T02:00:00-03:00"
     },
@@ -421,7 +581,7 @@
       "uf": "SP",
       "location": "SÃO PAULO/SP",
       "headline": "Defesa Civil:20h06  Chuva persistente no Litoral Norte de Sao Paulo. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado!",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T20:06:50-03:00",
       "expires": "2026-12-29T01:30:00-03:00"
     },
@@ -824,7 +984,7 @@
       "uf": "MT",
       "location": "Apiacás/MT",
       "headline": "Defesa Civil:MT. Previsao de Chuva ate 30mm/h, ventos de 40 a 60km/h. Riscos de queda de galhos de arvores, alagamentos e descargas eletricas. Ligue: 193/199.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T15:58:33-03:00",
       "expires": "2026-12-29T00:55:00-03:00"
     },
@@ -1097,7 +1257,7 @@
       "uf": "RJ",
       "location": "Magé/RJ",
       "headline": "Defesa Civil:Alerta de Chuvas Intensas para Mage/RJ Previsao de Pancadas de chuva, podendo vir com raios e rajadas de vento, 193/39557073/9864454 25/983325170.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T13:07:43-03:00",
       "expires": "2026-12-29T08:00:00-03:00"
     },
@@ -1110,7 +1270,7 @@
       "uf": "PR",
       "location": "PARANÁ/PR",
       "headline": "Defesa Civil:PR AVISO DE TEMPO - Temporais irregulares na tarde e noite de seg 28/12. Fique atento a novos alertas e evite o risco. Ocorrencias, ligue 199/193.",
-      "status": "vigente",
+      "status": "expirado",
       "onset": "2026-12-28T13:07:07-03:00",
       "expires": "2026-12-29T08:00:00-03:00"
     },
@@ -1217,142 +1377,25 @@
       "status": "vigente",
       "onset": "2026-12-28T09:52:44-03:00",
       "expires": "2026-12-29T23:59:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "09:30",
-      "senderName": "Defesa Civil de Niterói (RJ)",
-      "event": "Onda De Calor",
-      "nivel": "Alto",
-      "uf": "RJ",
-      "location": "Niterói/RJ",
-      "headline": "Defesa Civil:Niteroi: Permanencia do Nivel 3 de calor nesta segunda-feira (28/12). Hidrate-se e use roupas leves Em caso de emergencia: 199",
-      "status": "expirado",
-      "onset": "2026-12-28T09:30:22-03:00",
-      "expires": "2026-12-28T23:55:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "06:06",
-      "senderName": "Defesa Civil Estadual do Rio Grande do Sul",
-      "event": "Inundações",
-      "nivel": "Severo",
-      "uf": "RS",
-      "location": "Rosário do Sul/RS",
-      "headline": "Defesa Civil:RS: Alerta VERMELHO: INUNDACAO do rio Santa Maria. Risco MUITO ALTO em Rosario do Sul. Valido por 12h. Evite areas inundaveis. Emerg: 190/193.",
-      "status": "expirado",
-      "onset": "2026-12-28T06:06:50-03:00",
-      "expires": "2026-12-28T18:00:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "04:59",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "SP",
-      "location": "SÃO PAULO/SP",
-      "headline": "Defesa Civil:04h58 Chuva na regiao de Ubatuba. Tem ventos. Atinge municipios vizinhos. Tome cuidado nas proximas horas.",
-      "status": "expirado",
-      "onset": "2026-12-28T04:59:23-03:00",
-      "expires": "2026-12-28T06:55:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "03:11",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "AM",
-      "location": "AMAZONAS/AM",
-      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-28T03:11:48-03:00",
-      "expires": "2026-12-28T07:10:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "01:27",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "SP",
-      "location": "SÃO PAULO/SP",
-      "headline": "Defesa Civil:01h26 Chuva isolada na regiao de Rosana e Euclides da Cunha Paulista. Tem raios. Atinge municipios vizinhos. Tome cuidado nas proximas horas.",
-      "status": "expirado",
-      "onset": "2026-12-28T01:27:11-03:00",
-      "expires": "2026-12-28T03:30:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "01:10",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "SP",
-      "location": "SÃO PAULO/SP",
-      "headline": "Defesa Civil:01h09 Chuva isolada na regiao de Teodoro Sampaio. Tem raios. Atinge municipios vizinhos. Tome cuidado nas proximas horas.",
-      "status": "expirado",
-      "onset": "2026-12-28T01:10:49-03:00",
-      "expires": "2026-12-28T03:05:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "01:00",
-      "senderName": "Defesa Civil Estadual do Paraná",
-      "event": "Chuvas Intensas",
-      "nivel": "Alto",
-      "uf": "PR",
-      "location": "PARANÁ/PR",
-      "headline": "Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.",
-      "status": "expirado",
-      "onset": "2026-12-28T01:00:17-03:00",
-      "expires": "2026-12-28T03:55:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "00:56",
-      "senderName": "Defesa Civil Estadual De São Paulo",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "SP",
-      "location": "SÃO PAULO/SP",
-      "headline": "Defesa Civil:00h55 Chuva persiste na regiao de Maracai e Cruzalia. Tem raios. Atinge municipios vizinhos. Tome cuidado nas proximas horas.",
-      "status": "expirado",
-      "onset": "2026-12-28T00:56:02-03:00",
-      "expires": "2026-12-28T02:55:00-03:00"
-    },
-    {
-      "date": "28/12/2026",
-      "time": "00:22",
-      "senderName": "Defesa Civil Estadual do Amazonas",
-      "event": "Chuvas Intensas",
-      "nivel": "Médio",
-      "uf": "AM",
-      "location": "AMAZONAS/AM",
-      "headline": "Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.",
-      "status": "expirado",
-      "onset": "2026-12-28T00:22:33-03:00",
-      "expires": "2026-12-28T06:20:00-03:00"
     }
   ],
   "summary": {
-    "total_alerts": 85,
+    "total_alerts": 88,
     "by_nivel": {
-      "Médio": 39,
-      "Alto": 30,
+      "Médio": 41,
+      "Alto": 31,
       "Severo": 14,
       "Baixo": 1,
       "Extremo": 1
     },
     "by_channel_list": {
-      "Google": 85
+      "Google": 88
     },
     "by_region": {
-      "SE": 55,
-      "S": 18,
-      "N": 10,
-      "CO": 1,
+      "SE": 53,
+      "S": 20,
+      "N": 12,
+      "CO": 2,
       "NE": 1
     }
   }
